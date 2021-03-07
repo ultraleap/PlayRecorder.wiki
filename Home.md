@@ -1,0 +1,19 @@
+Welcome to the PlayRecorder wiki!
+
+Here you can find information about how to setup, use, and extend all the features of PlayRecorder.
+
+## Setup
+* Recording Setup
+* Playback Setup
+
+## Features
+* Recording Manager
+* Playback Manager
+* Record Components
+* Messages and Statistics
+* Timeline Window
+* Statistics Window
+
+## Extension
+* Expanding Record Components
+* Addons
