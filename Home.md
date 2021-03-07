@@ -13,6 +13,7 @@ Here you can find information about how to setup, use, and extend all the featur
 * Messages and Statistics
 * Timeline Window
 * Statistics Window
+* Playback Ignores
 
 ## Extension
 * Expanding Record Components
