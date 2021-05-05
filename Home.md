@@ -5,7 +5,7 @@ Here you can find information about how to setup, use, and extend all the featur
 ## Setup
 * [Getting Started](https://github.com/ultraleap/PlayRecorder/wiki/Getting-Started)
 * [Recording Setup](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Setup)
-* Playback Setup
+* [Playback Setup](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Setup)
 * [How It Works](https://github.com/ultraleap/PlayRecorder/wiki/How-It-Works)
 
 ## Features
