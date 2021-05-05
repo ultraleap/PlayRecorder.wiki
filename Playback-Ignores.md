@@ -1,0 +1,1 @@
+Playback Ignores are a feature that allow you to specify Unity core features and components to remain active on your `RecordComponents` during playback. By default, every `RecordComponent` will automatically disable every non-`RecordComponent` script attached to it.
