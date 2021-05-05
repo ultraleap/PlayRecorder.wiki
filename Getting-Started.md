@@ -6,4 +6,4 @@
 - Add PlayRecorder as a submodule within your project Assets folder, or import the Unity release.
   - Submoduling is recommended as versions may change data structures and thus break playback of your older recordings.
 
-Once you've completed the above stages you're ready to start recording and playing.
+Once you've completed the above stages you're ready to start [recording](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Setup) and [playing](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Setup).
