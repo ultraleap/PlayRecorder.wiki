@@ -17,5 +17,5 @@ Here you can find information about how to setup, use, and extend all the featur
 * Playback Ignores
 
 ## Extension
-* Expanding Record Components
+* [Expanding Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Expanding-Record-Components)
 * Addons
