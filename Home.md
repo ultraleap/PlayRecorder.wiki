@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/6281246/117145497-206d9f00-adab-11eb-82a7-065c3fecdcc9.png" />
+</p>
+
 Welcome to the PlayRecorder wiki!
 
 Here you can find information about how to setup, use, and extend all the features of PlayRecorder.
