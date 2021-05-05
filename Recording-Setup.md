@@ -8,4 +8,6 @@
 * Go into play mode and press `Start Recording`, once done press `Stop Recording` (Both functions can be triggered through code).
   * You need to be in play mode to start any recording. The recording manager will automatically stop recording when you exit play mode.
 
+Once you're done with recording, you can move onto [playing back your files](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Setup).
+
 ![The recording manager with two components added.](https://user-images.githubusercontent.com/6281246/117189100-b5858d80-add5-11eb-9f98-dc5d050dc713.png)
