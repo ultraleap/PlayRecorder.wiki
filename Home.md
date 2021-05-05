@@ -3,7 +3,8 @@ Welcome to the PlayRecorder wiki!
 Here you can find information about how to setup, use, and extend all the features of PlayRecorder.
 
 ## Setup
-* Recording Setup
+* [Getting Started](https://github.com/ultraleap/PlayRecorder/wiki/Getting-Started)
+* [Recording Setup](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Setup)
 * Playback Setup
 * [How It Works](https://github.com/ultraleap/PlayRecorder/wiki/How-It-Works)
 
