@@ -5,6 +5,7 @@ Here you can find information about how to setup, use, and extend all the featur
 ## Setup
 * Recording Setup
 * Playback Setup
+* How It Works
 
 ## Features
 * Recording Manager
