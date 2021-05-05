@@ -1,8 +1,8 @@
-- Add [Odin Serializer](https://odininspector.com/download) to your project.
+- Add [`Odin Serializer`](https://odininspector.com/download) to your project.
   - Ensure it is using the default namespace.
-  - Change your project's API Compatibility Level to .NET 4.x (```Edit -> Project Settings -> Player -> Other Settings -> API Compatibility Level```)
-- Add the Unity Editor Coroutines package to your project.
-  - ```Window -> Package Manager -> Search for Editor Coroutines -> Click Install```
+  - Change your project's API Compatibility Level to .NET 4.x (`Edit -> Project Settings -> Player -> Other Settings -> API Compatibility Level`)
+- Add the Unity `Editor Coroutines` package to your project.
+  - `Window -> Package Manager -> Search for Editor Coroutines -> Click Install`
 - Add PlayRecorder as a submodule within your project Assets folder, or import the Unity release.
   - Submoduling is recommended as versions may change data structures and thus break playback of your older recordings.
 
