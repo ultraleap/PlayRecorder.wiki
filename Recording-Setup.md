@@ -1,4 +1,3 @@
-![The recording manager with two components added.](https://user-images.githubusercontent.com/6281246/117189100-b5858d80-add5-11eb-9f98-dc5d050dc713.png)
 * Add the `RecordingManager` script to a new empty gameobject and set your recording folder and name.
   * Specify a custom frame rate if you wish.
   * All recordings are prefixed with a unix style date/time stamp to prevent overwriting.
@@ -8,3 +7,5 @@
   * Using a `TransformRecordComponent` will record changes to your transform (which is possibly closer to what you want).
 * Go into play mode and press `Start Recording`, once done press `Stop Recording` (Both functions can be triggered through code).
   * You need to be in play mode to start any recording. The recording manager will automatically stop recording when you exit play mode.
+
+![The recording manager with two components added.](https://user-images.githubusercontent.com/6281246/117189100-b5858d80-add5-11eb-9f98-dc5d050dc713.png)
