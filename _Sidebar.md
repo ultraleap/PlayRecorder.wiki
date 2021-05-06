@@ -1,3 +1,5 @@
+[**Home**](https://github.com/ultraleap/PlayRecorder/wiki)
+
 **Setup**
 * [Getting Started](https://github.com/ultraleap/PlayRecorder/wiki/Getting-Started)
 * [Recording Setup](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Setup)
