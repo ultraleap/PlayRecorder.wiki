@@ -19,7 +19,7 @@ Here you can find information about how to setup, use, and extend all the featur
 * Messages and Statistics
 * Timeline Window
 * Statistics Window
-* Playback Ignores
+* [Playback Ignores](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Ignores)
 
 ## Extension
 * [Expanding Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Expanding-Record-Components)
