@@ -7,14 +7,14 @@
 * [How It Works](https://github.com/ultraleap/PlayRecorder/wiki/How-It-Works)
 ***
 **Features**
-* Recording Manager
-* Playback Manager
-* Record Components
-* Messages and Statistics
-* Timeline Window
-* Statistics Window
-* Playback Ignores
+* [Recording Manager](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Manager)
+* [Playback Manager](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Manager)
+* [Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Record-Components)
+* [Messages and Statistics](https://github.com/ultraleap/PlayRecorder/wiki/Messages-and-Statistics)
+* [Timeline Window](https://github.com/ultraleap/PlayRecorder/wiki/Timeline-Window)
+* [Statistics Window](https://github.com/ultraleap/PlayRecorder/wiki/Statistic-Window)
+* [Playback Ignores](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Ignores)
 ***
 **Extension**
 * [Expanding Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Expanding-Record-Components)
-* Addons
+* [Addons](https://github.com/ultraleap/PlayRecorder/wiki/Addons)
