@@ -1,4 +1,4 @@
-The Statistic Window shows statistics from recorded files, without having to play through the files. It lets you individually review files, or look through all files together. Due to the nature of how statistics are recorded (being tied to a recording tick), you can view statistics over time, as well as pinpointing specific values.
+The Statistic Window shows [`Statistics`](https://github.com/ultraleap/PlayRecorder/wiki/Messages-and-Statistics) from recorded files, without having to play through the files. It lets you individually review files, or look through all files together. Due to the nature of how statistics are recorded (being tied to a recording tick), you can view statistics over time, as well as pinpointing specific values.
 
 To access the Statistic Window go to `Tools -> PlayRecorder -> Statistics`.
 
