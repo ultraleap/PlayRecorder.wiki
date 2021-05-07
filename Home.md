@@ -13,8 +13,8 @@ Here you can find information about how to setup, use, and extend all the featur
 * [How It Works](https://github.com/ultraleap/PlayRecorder/wiki/How-It-Works)
 
 ## Features
-* Recording Manager
-* Playback Manager
+* [Recording Manager](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Manager)
+* [Playback Manager](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Manager)
 * Record Components
 * Messages and Statistics
 * Timeline Window
