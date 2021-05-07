@@ -1,6 +1,8 @@
 The Playback Manager controls all loading and playing of files for PlayRecorder. It also stores a cache of currently loaded files that can be used throughout varying tools such as the Timeline and Statistics. You can load multiple files into the Playback Manager and swap between them during playback.
 
-Similarly to the Recording Manager, playback happens during a custom thread. 
+Similarly to the Recording Manager, playback happens during a custom thread.
+
+As with other editor interfaces, hover over the different fields to see more information about them.
 
 ## Loading Files
 
