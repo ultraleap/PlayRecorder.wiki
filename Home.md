@@ -23,4 +23,4 @@ Here you can find information about how to setup, use, and extend all the featur
 
 ## Extension
 * [Expanding Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Expanding-Record-Components)
-* Addons
+* [Addons](https://github.com/ultraleap/PlayRecorder/wiki/Addons)
