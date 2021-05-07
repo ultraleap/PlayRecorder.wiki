@@ -25,3 +25,15 @@ The Recorded Items section shows exactly which `RecordComponents` were recorded 
 These will generally be automatically assigned when the `Update Files` button is pressed, however will show a red icon if the component is not assigned. It is not integral that every item is assigned for playback, as the system will simply only send the data and updates to the assigned items. If the items have been incorrectly assigned, or you wish to change their assignment, simply change the `RecordComponent` attached to the object, however the item will reject `RecordComponent` objects of differing types to the ones they were recorded (e.g. you cannot assign an `AnimatorRecordComponent` to a `TransformRecordComponent`). This flexibility allows you to record using one set of `RecordComponent` objects in your scene, and then playback using another.
 
 ![The recorded items section of the Playback Manager](https://user-images.githubusercontent.com/6281246/117373530-4dad7080-aec3-11eb-8120-d1e1ffe76863.png)
+
+## Playback Ignores
+
+For more information see [Playback Ignores](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Ignores).
+
+![Playback Ignores](https://user-images.githubusercontent.com/6281246/117434855-14a5e800-af25-11eb-9410-2a5d74c4bbf0.png)
+
+## Playback Parameters
+
+The playback parameters section lets you adjust playback of your files. From here you can play/pause your recordings, jump to specified areas of the recording, and change the playback speed of your recordings.
+
+![Playback parameters](https://user-images.githubusercontent.com/6281246/117434979-3d2de200-af25-11eb-86e7-1afbbad32c3d.png)
