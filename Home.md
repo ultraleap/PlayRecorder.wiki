@@ -16,9 +16,9 @@ Here you can find information about how to setup, use, and extend all the featur
 * [Recording Manager](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Manager)
 * [Playback Manager](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Manager)
 * [Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Record-Components)
-* Messages and Statistics
-* Timeline Window
-* Statistics Window
+* [Messages and Statistics](https://github.com/ultraleap/PlayRecorder/wiki/Messages-and-Statistics)
+* [Timeline Window](https://github.com/ultraleap/PlayRecorder/wiki/Timeline-Window)
+* [Statistics Window](https://github.com/ultraleap/PlayRecorder/wiki/Statistic-Window)
 * [Playback Ignores](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Ignores)
 
 ## Extension
