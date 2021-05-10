@@ -8,4 +8,4 @@
 
 **As a general rule of thumb, PlayRecorder has a lot of information stored within tooltips in Unity. If you're requiring more information about a field, try hovering over it within the Unity Editor and you should see a more detailed explanation.**
 
-Once you've completed the above stages you're ready to start [recording](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Setup) and [playing](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Setup).
+Once you've completed the above stages you're ready to start [🔴 recording](https://github.com/ultraleap/PlayRecorder/wiki/Recording-Setup) and [▶ playing](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Setup).
