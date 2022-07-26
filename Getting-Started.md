@@ -1,5 +1,5 @@
-- Add [`Odin Serializer`](https://odininspector.com/download) to your project.
-  - Ensure it is using the default namespace.
+- Add [`Odin Serializer`](https://github.com/TeamSirenix/odin-serializer) to your project.
+  - Download the repo as a zip and copy only the `Odin Serializer` folder to your Unity project.
   - Change your project's API Compatibility Level to .NET 4.x (`Edit -> Project Settings -> Player -> Other Settings -> API Compatibility Level`)
 - Add the Unity `Editor Coroutines` package to your project.
   - `Window -> Package Manager -> Search for Editor Coroutines -> Click Install`
