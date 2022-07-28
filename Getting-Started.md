@@ -5,6 +5,7 @@
   - `Window -> Package Manager -> Search for Editor Coroutines -> Click Install`
 - Add PlayRecorder as a submodule within your project Assets folder, or import the [Unity package release](https://github.com/ultraleap/PlayRecorder/releases).
   - Submoduling is recommended as updates may change data structures and thus break playback of your older recordings.
+  - As a temporary fix, please change the lines in the [`FileUtil.cs`](https://github.com/ultraleap/PlayRecorder/blob/master/Scripts/Util/FileUtil.cs) script where `SerializationUtility` is found to `OdinSerializer.SerializationUtility`
 
 **As a general rule of thumb, PlayRecorder has a lot of information stored within tooltips in Unity. If you're requiring more information about a field, try hovering over it within the Unity Editor and you should see a more detailed explanation.**
 
