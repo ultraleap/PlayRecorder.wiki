@@ -1,12 +1,15 @@
-- Add [`Odin Serializer`](https://github.com/TeamSirenix/odin-serializer) to your project.
-  - Download the repo as a zip and copy only the `Odin Serializer` folder to your Unity project.
-  - Change your project's API Compatibility Level to .NET 4.x (`Edit -> Project Settings -> Player -> Other Settings -> API Compatibility Level`)
+- Add [`Odin Serializer`](https://odininspector.com/download#serializer) to your project.
+  - Change your project's API Compatibility Level to .NET 4.x or .NET Framework (`Edit -> Project Settings -> Player -> Other Settings -> API Compatibility Level`)
   - Enable the Allow 'unsafe' code option (`Edit -> Project Settings -> Player -> Other Settings -> Script Compilation`)
 - Add the Unity `Editor Coroutines` package to your project.
   - `Window -> Package Manager -> Search for Editor Coroutines -> Click Install`
-- Add PlayRecorder as a submodule within your project Assets folder, or import the [Unity package release](https://github.com/ultraleap/PlayRecorder/releases).
-  - Submoduling is recommended as updates may change data structures and thus break playback of your older recordings.
-  - As a temporary fix, please change the lines in the [`FileUtil.cs`](https://github.com/ultraleap/PlayRecorder/blob/master/Scripts/Util/FileUtil.cs) script where `SerializationUtility` is found to `OdinSerializer.SerializationUtility`
+- Add PlayRecorder as a package from the Package Manager. This can be done in two ways, either from a Git URL or by downloading this repo.
+  - Git URL Method
+    - Press `Add package from git URL...` and enter https://github.com/ultraleap/PlayRecorder.git
+    - If you wish to specify a specific version or branch you can do so as https://github.com/ultraleap/PlayRecorder.git#branch or https://github.com/ultraleap/PlayRecorder.git#v1.1
+  - Local Package Method
+    - Download the repo or release code and extract it to a folder within your project
+    - Press `Add package from disk...` and select the `package.json` file from your local files
 
 **As a general rule of thumb, PlayRecorder has a lot of information stored within tooltips in Unity. If you're requiring more information about a field, try hovering over it within the Unity Editor and you should see a more detailed explanation.**
 
