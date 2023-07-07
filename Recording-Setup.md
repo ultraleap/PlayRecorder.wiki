@@ -2,6 +2,7 @@
   * Specify a custom frame rate if you wish.
   * All recordings are prefixed with a unix style date/time stamp to prevent overwriting.
   * All recording folders are relative to the Unity [dataPath](https://docs.unity3d.com/ScriptReference/Application-dataPath.html) location.
+    * On Android this will be relative to the Unity [persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) location.
 * Assign a `RecordComponent` to any object within your scene, for example a TransformRecordComponent to your camera (which will record the transform), and give it a unique descriptor.
   * By default an empty RecordComponent will only record the Unity gameobject enable/disable events and any messages fed to it.
   * Using a `TransformRecordComponent` will record changes to your transform (which is possibly closer to what you want).
