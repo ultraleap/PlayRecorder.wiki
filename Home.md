@@ -20,6 +20,7 @@ Here you can find information about how to setup, use, and extend all the featur
 * [⏲ Timeline Window](https://github.com/ultraleap/PlayRecorder/wiki/Timeline-Window)
 * [🔢 Statistics Window](https://github.com/ultraleap/PlayRecorder/wiki/Statistic-Window)
 * [🙈 Playback Ignores](https://github.com/ultraleap/PlayRecorder/wiki/Playback-Ignores)
+* [🤖 Android Recordings](https://github.com/ultraleap/PlayRecorder/wiki/Android-Recordings)
 
 ## Extension
 * [📈 Expanding Record Components](https://github.com/ultraleap/PlayRecorder/wiki/Expanding-Record-Components)
