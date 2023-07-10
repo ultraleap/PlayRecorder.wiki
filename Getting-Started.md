@@ -1,6 +1,6 @@
 - Add [`Odin Serializer`](https://odininspector.com/download#serializer) to your project.
   - Note that you must download the version from their website that creates a .unitypackage.
-  - If you don't you will need to follow the steps below in [Github/Source Odin Serializer Installation](#Github/Source Odin Serializer Installation)
+  - If you don't you will need to follow the steps below in [Github/Source Odin Serializer Installation](#githubsource-odin-serializer-installation)
   - Change your project's API Compatibility Level to .NET 4.x or .NET Framework (`Edit -> Project Settings -> Player -> Other Settings -> API Compatibility Level`)
   - Enable the Allow 'unsafe' code option (`Edit -> Project Settings -> Player -> Other Settings -> Script Compilation`)
 - Add the Unity `Editor Coroutines` package to your project.
