@@ -3,10 +3,12 @@
   - Enable the Allow 'unsafe' code option (`Edit -> Project Settings -> Player -> Other Settings -> Script Compilation`)
 - Add the Unity `Editor Coroutines` package to your project.
   - `Window -> Package Manager -> Search for Editor Coroutines -> Click Install`
-- Add PlayRecorder as a package from the Package Manager. This can be done in two ways, either from a Git URL or by downloading this repo.
+- Add PlayRecorder as a package from the Package Manager. This can be done in two ways, either from a Git URL, OpenUPM, or by downloading this repo.
   - Git URL Method
     - Press `Add package from git URL...` and enter https://github.com/ultraleap/PlayRecorder.git
-    - If you wish to specify a specific version or branch you can do so as https://github.com/ultraleap/PlayRecorder.git#branch or https://github.com/ultraleap/PlayRecorder.git#v1.1
+    - If you wish to specify a specific version or branch you can do so as https://github.com/ultraleap/PlayRecorder.git#branch or https://github.com/ultraleap/PlayRecorder.git#1.1.0
+  - OpenUPM
+    - Installation instructions can be found at https://openupm.com/packages/com.ultraleap.playrecorder/#modal-manualinstallation
   - Local Package Method
     - Download the repo or release code and extract it to a folder within your project
     - Press `Add package from disk...` and select the `package.json` file from your local files
